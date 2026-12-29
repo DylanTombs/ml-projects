@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+out/
+.DS_Store
+drone_race/simulator
+drone_race/.venv/
+drone_race/stages/
+flights/

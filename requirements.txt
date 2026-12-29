@@ -1,0 +1,8 @@
+torch
+numpy
+scipy
+scikit-image
+matplotlib
+pillow
+requests
+pytest
