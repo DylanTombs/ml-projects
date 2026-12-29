@@ -1,5 +1,5 @@
 #!/bin/bash
-# Gets the racing simulator and installs it in its own environment (about 1.6 GB). Needs git and Python 3.12 or 3.13.
+# Gets the racing simulator and installs it in its own environment (about 1.7 GB). Needs git and Python 3.12 or 3.13.
 set -e
 cd "$(dirname "$0")"
 [ -d simulator ] || git clone https://github.com/learnsyslab/lsy_drone_racing simulator
