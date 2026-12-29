@@ -8,3 +8,5 @@ drone_race/simulator
 drone_race/.venv/
 drone_race/stages/
 flights/
+engines/
+*.log

@@ -6,3 +6,5 @@ matplotlib
 pillow
 requests
 pytest
+chess
+zstandard
